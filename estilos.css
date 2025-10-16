@@ -1,0 +1,591 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+}
+
+:root{
+    --tipografía:rgb(192, 34, 61);
+    --background:rgb(246, 221, 200);
+    --azul:rgb(38, 38, 181);
+    --header: rgb(210, 200, 200);
+}
+
+body{
+   background-color: var(--background);
+   color: var(--tipografía);
+   text-align: center;
+   max-width: 100%;
+    overflow-x: hidden;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--header);
+    align-items: center;
+    padding: 0.2em 1em;
+    overflow-x: hidden;
+}
+
+#logo{
+    width: 50px;
+}
+#menu{
+    width: 2rem;
+}
+
+header nav{
+    display: none;
+}
+#carrito{
+    display: none;
+}
+#portada{
+    background-image: url(img/SUSHI\ JIN\ ART\ GIF.gif);
+    background-size: cover;
+}
+
+
+#tit1{
+    font-size: 18px;
+    color: white;
+}
+h1{
+    font-size: 50px;
+    font-weight: 1000;
+    color: white;
+}
+
+#portada a{
+    padding: 0.4em 1em;
+    color: var(--background);
+    background-color: var(--tipografía);
+    border-radius: 15px 0px 15px 15px;
+    border: solid white 2px;
+    transition: 0.3s;
+    margin: 1em 0em;
+    width: 60%;
+}
+
+
+#textos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 10em 2em 0.5em;
+    flex-direction: column;
+    text-align: start;
+}
+
+#textos p{
+    padding: 0.5em 0em;
+    font-size: 20px;
+    font-weight: 400;
+    color: white;
+}
+
+
+
+
+
+
+.contenedor{
+    max-width: 300px;
+    width:90%;
+    margin: 0 auto;
+}
+
+h2{
+    padding-top: 1em;
+    font-size: 1.6em;
+}
+
+#rolls{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5em;
+}
+
+#roll6{
+    display: none;
+}
+
+#rolls img{
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5.5px;
+    box-shadow: 0px 5px 5px 0px rgba(26, 26, 26, 0.889);
+}
+
+#rolls article h3{
+    padding-top: 1.2em;
+}
+
+#rolls article{
+    width: 50%;
+    padding: 1em;
+    margin-bottom: 1.01em;
+    flex-grow:2;
+    flex-basis: 100px;
+    margin-bottom: 0;
+    text-align: start;
+}
+
+#rolls article p{
+    font-size: 1em;
+    line-height: 1.25em;
+    color: var(--tipografía);
+    padding: 1em 0em 1em;
+    text-align: start;
+}
+
+#rolls article a{
+    padding: 0.4em 1em;
+    color: var(--background);
+    background-color: var(--tipografía);
+    border-radius: 15px 0px 15px 0px;
+    border: solid white 2px;
+    transition: 0.3s;
+}
+
+
+
+
+#combos h2{
+    padding-bottom: 1em;
+}
+
+#combos{
+    background-color: var(--header);
+    padding-bottom: 3em;
+}
+#divcombo{
+    max-width: 1280px;
+    width: 75%;
+    margin: 0 auto;
+}
+
+#combos img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5.5px;
+    box-shadow: 0px 5px 5px 0px rgba(26, 26, 26, 0.889);
+    margin: 0.5em 0em;
+}
+
+
+
+#globitoingre{
+    margin-bottom: 1em;
+    text-align: start;
+}
+#ingredientes img{
+    display: none;
+}
+#quesos, #soja{
+    display: none;
+}
+#contenidoingre{
+    max-width: 80%;
+    margin: 0 auto;
+    padding-bottom: 4.5em;
+    width: 80%;
+    
+}
+#ingredientes article{
+    border: 4px solid white;
+    border-radius: 15px;
+    text-align: start;
+    padding: 1.5em;
+    margin: 1em 0em;
+    color: white;
+    background-color: var(--tipografía);
+}
+#ingredientes article h3{
+    padding-bottom: 0.3em;
+}
+
+
+
+footer{
+    border-top: 2px solid white;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5em 1em;
+    align-items: center;
+    font-weight: bold;
+}
+footer a{
+    font-size: 0.8em;
+    color: var(--tipografía);
+}
+
+#iconos img{
+    width: 2rem;
+}
+
+/*CRÉDITOS*/
+#creditimg{
+    display: flex;
+    flex-direction: column;
+}
+#créditos h1{
+    font-size: 3em;
+    padding: 2rem;
+    color: var(--tipografía);
+}
+#créditos p{
+    color: var(--tipografía);
+    text-decoration: underline;
+    font-size: 1em;
+    padding-bottom: 2em;
+}
+#creditimg img{
+    transition: 0.2s ease-in-out;
+    border-radius: 15px;
+}
+.contenidoimg{
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+
+
+
+/*TABLET*/ 
+@media all and (min-width: 768px){
+    #carrito{
+        display: block;
+    }
+    header a #menu{
+        display: none;
+    }
+
+    header{
+        display: flex;
+        justify-content: space-between;
+    }
+    
+    header nav{
+        display: block;
+        padding: 0.6em;
+    }
+    nav a{
+        background-color: var(--tipografía);
+        color: var(--background);
+        text-decoration: none;
+        transition: 0.3s;
+        padding: 0.9em;
+        border-radius: 18px;
+        border: 2px solid white;
+        font-size: 0.8em;
+        margin: 0em 0.5em;
+    }
+    #globitos{
+        color: var(--background);
+        background-color: var(--azul);
+    }
+    nav a:hover{
+        color: var(--tipografía);
+        background-color: var(--background);
+        font-size: 1.6em;
+        font-weight: bold;
+        cursor: pointer;
+        text-decoration: underline;
+    }
+    #logo{
+        width: 65px;
+    }
+    #carrito img{
+        display: block;
+        width: 30px;
+    }
+
+    #tit1{
+        font-size:20px;
+    }
+    h1{
+        font-size: 60px;
+    }
+    #portada a{
+        width: 35%;
+    }
+    #portada a:hover{
+    background-color: var(--background);
+    color: var(--tipografía);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+    #textos{
+        max-width: 450px;
+        padding-bottom: 10em;
+        margin-left: 6em;
+    }
+
+    .contenedor{
+        max-width: 1200px;
+    }
+
+    #rolls{
+        gap: 1.3em;
+    }
+    #rolls img{
+        height: 250px;
+        transition: 0.2s;
+    }
+    #rolls img:hover{
+        border: 3px white solid;
+    }
+
+    #rolls article{
+        flex-basis: 30%;
+    }
+    #rolls #roll5{
+        flex-basis: 60%;
+    }
+    
+    #rolls article a:hover{
+    background-color: var(--background);
+    color: var(--tipografía);
+    font-size: 18px;
+    font-weight: bold;
+}
+    #divcombo{
+        max-width: 1280px;
+        width: 95%;
+    }
+    #divcombo img{
+      width: 220px;
+    }
+    #articleingre article{
+        flex-basis: 40%;
+    }
+    #contenidoingre{
+    max-width: 650px;
+    margin: 0 auto;
+
+}
+    #globitoingre{
+    margin-bottom: 1.2em;
+    text-align: center;
+}
+    #quesos, #soja{
+        display: block;
+    }
+
+
+
+    #articleingre{
+        padding-bottom: 6em;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1em;
+        margin: 0 auto;
+        max-width: 100%;
+        justify-content: center;
+    }
+    #articleingre article{
+        flex-basis: 25%;
+        flex-grow: 1;
+  }
+
+    #ingredientes article p{
+        font-size: 1.2em;
+    }
+
+    #articleingre #soja{
+    flex-basis: 60%;
+    }
+
+    footer a{
+    font-size: 1em;
+}
+    footer a:active{
+        color: var(--azul);
+    }
+
+    #iconos img{
+    width: 30px;
+}
+    #iconos img:hover{
+    width:3.2rem;
+}
+
+/*créditos*/
+#créditos h1{
+    font-size: 4em;
+}
+#creditimg img:hover{
+    transform: scale(1.1);
+    border: 5px solid white;
+}
+.contenidoimg{
+    width: 40%;
+    height: 300px;
+    object-fit: cover;
+}
+
+}
+
+@media all and (min-width:958px){
+    #rolls article{
+        flex-basis: 250px;
+    }
+}
+
+
+
+/*DESKTOP*/
+@media all and (min-width: 1200px){
+    #logo{
+        width: 70px;
+    }
+    #carrito img{
+        width: 40px;
+    }
+    #tit1{
+        font-size: 1.5em;
+    }
+    h1{
+        font-size: 6em;
+    }
+    #portada p{
+        font-size: 1.5em;
+    }
+    #portada a{
+        font-size: 1.2em;
+    }
+    nav a{
+        font-size: 1.1em;
+        padding: 0.6em 1em;
+        background-color: var(--tipografía);
+        color: var(--background);
+        transition: 0.3s;
+        border-radius: 18px;
+        border: 2px solid white;
+    } 
+    nav a:hover{
+        color: var(--tipografía);
+        background-color: var(--background);
+        font-size: 1.3em;
+        font-weight: bold;
+        cursor: pointer;
+        text-decoration: underline;
+    }
+    #textos{
+        padding: 15em 0em 15em 0em;
+        max-width:500px;
+        margin-left: 15em;
+    }
+    #rolls{
+        padding-bottom: 4em;
+    }
+    #h2rolls{
+        padding-bottom: 1em;
+        font-size: 2em;
+    }
+      #rolls #roll5{
+        flex-basis: 40%;
+    }
+    
+    #rolls #roll6{
+        display: block;
+        margin-bottom: 3em;
+        flex-basis: 40%;
+    }
+    #rolls article{
+        flex-basis: 250px;
+    }
+    #rolls article p{
+        padding: 1em 0em 2em;
+        font-size: 1.2em;
+    }
+    #rolls article a{
+        font-size: 1.2em;
+    }
+    #combos{
+        padding-bottom: 10em;
+    }
+    #globitocombo{
+        font-size: 2em;
+    }
+    #divcombo{
+        max-width: 1200px;
+        width: 95%;
+    }
+    #divcombo img{
+      width: 300px;
+      height: 400px;
+      transition: 0.2s ease-in-out;
+    }
+    #divcombo img:hover{
+        transform: scale(1.12);
+        border: 1.2px white solid;
+    }
+    #ingredientes article{
+    transition: 0.2s;
+}
+    #ingredientes article:hover{
+        border: 6px solid var(--header) ;
+    }
+    #ingredientes img{
+    display: block;
+    width: 100%;
+}
+    #globitoingre{
+    margin:0.3em 0em 1.4em;
+    font-size: 2em;
+    text-align: center;
+}
+
+   #contenidoingre{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 6px;
+}
+
+    footer a{
+    font-size: 1.2em;
+}
+  #iconos img{
+    width: 2.6rem;
+}
+    #iconos img:hover{
+    width:2.9rem;
+}
+
+
+    #créditos h1{
+    font-size: 4em;
+}
+    #créditos p{
+        font-size: 1.8em;
+}
+    #creditimg{
+        flex-wrap: wrap;
+    }
+    #crediticon img{
+        width: 200px;
+        object-fit: contain;
+    }
+}
+
+@media all and (min-width:1400px){
+    #rolls article{
+        flex-basis: 250px;
+    }
+}
